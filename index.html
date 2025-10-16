@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Click Fit</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <img src="assets/img1.png" id="img-1" alt="" />
+      <div class="hero-main">
+        <div class="logo">
+          <h1>CLICK FIT</h1>
+        </div>
+        <nav class="navbar navbar-expand-lg">
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+              <a class="nav-link" aria-current="page" href="#">Home</a>
+              <a class="nav-link" href="#">Program</a>
+              <a class="nav-link" href="#">Results</a>
+              <a class="nav-link" href="#">Pricing</a>
+            </div>
+          </div>
+        </nav>
+        <button class="btn btn-primary">Get Started</button>
+      </div>
+    </header>
+
+    <div class="hero-image">
+      <div class="lines">
+        <div class="v1" id="line"></div>
+        <div class="v2" id="line"></div>
+        <div class="v3" id="line"></div>
+        <div class="v4" id="line"></div>
+      </div>
+      <img src="assets/img1.png" id="img-2" alt="" />
+    </div>
+
+    <div class="hero-text">
+      <h1>Transform World around you.</h1>
+      <h1>Not just your body.</h1>
+      <p>
+        Join Click Fit today and embark on a transformative journey to a
+        healthier, happier you. Your fitness adventure starts here!
+      </p>
+    </div>
+    <section>
+      <div class="people">
+        <div class="text" id="text-1"><span>120+</span> Successful Stories</div>
+        <div class="text" id="text-2"><span>120+</span> Active Members</div>
+        <div class="text" id="text-3">
+          <span>24/7</span> Active Communication
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <div class="main-body">
+        <div class="main">
+          <div class="img">
+            <img src="assets/img1.png" alt="" srcset="" />
+          </div>
+          <div class="main-image">
+            <img src="assets/flower.png" alt="" />
+          </div>
+
+          <div class="main-text">
+            <h1>Transform World around you.</h1>
+            <h1>Not just your body.</h1>
+            <p>
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout. The
+              point of using Lorem Ipsum is that it has a more-or-less normal
+              distribution of letters.
+            </p>
+            <button class="btn" id="btn1">Start Now</button>
+            <button class="btn btn-outline-secondary" id="btn2">
+              Join for free Communication
+            </button>
+            <div class="numbers">
+              <p><span>10+</span>years of experience</p>
+              <p><span>100+</span>satisfed customers</p>
+              <p><span>100+</span>success stories</p>
+            </div>
+          </div>
+          <div class="main-image-2">
+            <img src="assets/sp1.jpg" alt="" srcset="" />
+          </div>
+        </div>
+
+        <div class="main-2">
+          <div class="people-text">
+            <p>People who believed in us</p>
+          </div>
+          <div class="cards">
+            <div class="card-1" id="card">
+              <img src="assets/sp2.jpg" alt="" srcset="" />
+              <div class="txt">
+                <h2>Emma Carter</h2>
+                <p>
+                  Emma is a certified personal trainer and nutrition specialist
+                  with over 8 years of experience. She focuses on strength
+                  training, body recomposition, and helping women build
+                  confidence through fitness.
+                </p>
+              </div>
+            </div>
+            <div class="card-2" id="card">
+              <img src="assets/sp3.jpg" alt="" srcset="" />
+              <div class="txt">
+                <h2>Sofia Martinez</h2>
+                <p>
+                  Sofia combines functional training and mindfulness to help her
+                  clients achieve both physical and mental balance. Her workouts
+                  are known for being challenging yet deeply empowering.
+                </p>
+              </div>
+            </div>
+            <div class="card-3" id="card">
+              <img src="assets/sp4.jpg" alt="" srcset="" />
+              <div class="txt">
+                <h2>Ava Thompson</h2>
+                <p>
+                  Ava is a former athlete turned fitness coach who specializes
+                  in endurance and mobility training. Her sessions blend cardio,
+                  flexibility, and motivation to transform lifestyles
+                  sustainably.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="main-4">
+          <div class="pricing-text">
+            <p id="getFact">API : Loading ...</p>
+          </div>
+          <div class="text-center">
+            <h2 class="text-dark">📸 Upload Your Images</h2>
+            <p class="text-dark">Drag & drop or click to upload images</p>
+
+            <div class="upload-container">
+              <div id="dropZone">
+                <i class="fa-solid fa-cloud-arrow-up fa-3x text-primary"></i>
+                <input
+                  type="file"
+                  id="fileInput"
+                  multiple
+                  accept="image/*"
+                  style="display: none"
+                />
+              </div>
+
+              <div id="preview" class="image-gallery"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="main-3">
+          <div class="pricing-text">
+            <p>Start your journey today</p>
+          </div>
+          <div class="pricing">
+            <div class="pr">
+              <p class="price-title">Perfect for Beginners</p>
+              <h1 class="price">$19 <span id="mnth">/ month</span></h1>
+              <button type="button" class="upg">Upgrade for Beginners</button>
+
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Access to standard workouts</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Personalized weekly plan</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Progress tracking dashboard</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Email support</p>
+                </div>
+              </div>
+            </div>
+            <div class="pr">
+              <p class="price-title">Motivated individuals</p>
+              <h1 class="price">$49 <span id="mnth">/ month</span></h1>
+              <button type="button" class="upg">Upgrade for Individuals</button>
+
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Everything in Basic Fit</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Custom nutrition plan</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Live trainer sessions (2x / month)</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Progress analytics & body metrics</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Access to members-only community</p>
+                </div>
+              </div>
+            </div>
+            <div class="pr">
+              <p class="price-title">Athletes and professionals</p>
+              <h1 class="price">$99 <span id="mnth">/ month</span></h1>
+              <button type="button" class="upg">Upgrade for Athletes</button>
+
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Everything in Pro Transformation</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>1-on-1 personal trainer (weekly)</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Full nutrition + supplement plan</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Mindset & motivation coaching</p>
+                </div>
+              </div>
+              <div class="p">
+                <div class="p-img">
+                  <img src="assets/cocher.png" alt="" class="coche" />
+                </div>
+                <div class="p-txt">
+                  <p>Priority support 24/7</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <p>&copy; 2025 Click Fit. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Contact Us</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn-script.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
